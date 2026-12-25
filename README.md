@@ -1,4 +1,4 @@
-1   # Digital literacy and AI.
+1   # Digital literacy and AI Portfolio
 2   ##  About me 
 3   _I am currently studying as a freshman student at CADT.
 4   ## What I learned
