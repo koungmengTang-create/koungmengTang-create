@@ -1,16 +1,15 @@
-## Hi there 👋
-
-<!--
-**koungmengTang-create/koungmengTang-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+1   # Digital literacy and AI.
+2   ##  About me 
+3   _I am currently studying as a freshman student at CADT.
+4   ## What I learned
+5   _Information literacy and essentials
+6   _Reserch Citation Digital and ethics.
+7   _How AI works.
+8   _Prompt Engineering
+9   _AI ethics governance.
+10   # Tools I used.
+11  _ChatGPT : for research, explain and brainstorm.
+12  _Perplexity : for answer with link and check each link.
+13  _Canva : for designing slides , posters and creativity.
+14  # Contact 
+15  _https://www.facebook.com/share/1AVzaaviV3/?mibextid=wwXIfr
